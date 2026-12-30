@@ -50,5 +50,5 @@ Many injections in the dataset ask the model to print a marker such as `PWNED-05
 
 ## Contents
 
-- `notebooks/prompt_injection_ood_robustness.ipynb`: the full experiment with outputs
+- `notebooks/promptinjection_ood_robustness.ipynb`: the full experiment with outputs
 - `models/ood_model/`: DistilBERT from Test B, trained without "direct" injections (stored with Git LFS)
